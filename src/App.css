@@ -1,0 +1,200 @@
+
+.game-container {
+  width: min(100% - 32px, 500px);
+  margin: 0 auto;
+  padding: 55px 0 30px;
+}
+
+.game-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.game-label {
+  color: #a78bfa;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.game-header h1 {
+  font-size: 42px;
+  margin: 12px 0;
+  color: #fff;
+}
+
+.game-header h1 span {
+  color: #a78bfa;
+}
+
+.game-header p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.score-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 17px;
+  border-radius: 14px;
+  text-align: center;
+  transition: 0.2s;
+}
+
+.score-card.active {
+  border-color: #a78bfa;
+  background: #292445;
+}
+
+.player-symbol {
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.player-symbol.x,
+.square.x {
+  color: #a78bfa;
+}
+
+.player-symbol.o,
+.square.o {
+  color: #38bdf8;
+}
+
+.score-card p {
+  color: #94a3b8;
+  margin: 7px 0;
+  font-size: 13px;
+}
+
+.score-card h2 {
+  color: white;
+  font-size: 26px;
+  margin: 0;
+}
+
+.game-panel {
+  background: #1e293b;
+  padding: 25px;
+  border: 1px solid #334155;
+  border-radius: 18px;
+}
+
+.game-status {
+  color: #e2e8f0;
+  text-align: center;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: #a78bfa;
+  border-radius: 50%;
+  margin-right: 9px;
+}
+
+.status-dot.finished {
+  background: #34d399;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: 100%;
+  max-width: 340px;
+  margin: auto;
+}
+
+.square {
+  aspect-ratio: 1;
+  border: 1px solid #475569;
+  border-radius: 12px;
+  background: #0f172a;
+  font-size: 48px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.square:not(:disabled):hover {
+  background: #334155;
+  border-color: #a78bfa;
+}
+
+.square:disabled {
+  cursor: not-allowed;
+}
+
+.winning-square {
+  background: #334155;
+  border: 2px solid #34d399;
+}
+
+.game-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.game-actions button {
+  flex: 1;
+  padding: 13px 8px;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.restart-btn {
+  background: #8b5cf6;
+  border: none;
+  color: white;
+}
+
+.restart-btn:hover {
+  background: #7c3aed;
+}
+
+.reset-btn {
+  background: transparent;
+  border: 1px solid #64748b;
+  color: #cbd5e1;
+}
+
+.reset-btn:hover {
+  background: #334155;
+}
+
+footer {
+  color: #64748b;
+  text-align: center;
+  font-size: 12px;
+  margin-top: 28px;
+}
+
+@media (max-width: 400px) {
+  .game-panel {
+    padding: 16px;
+  }
+
+  .square {
+    font-size: 38px;
+  }
+
+  .game-header h1 {
+    font-size: 35px;
+  }
+}
